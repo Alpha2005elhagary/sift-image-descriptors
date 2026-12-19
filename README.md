@@ -4,7 +4,7 @@ Notebook, Arabic report, talk notes and presentation for the SIFT photo comparis
 
 ## Download all files
 
-One zip with every file: https://gofile.io/d/eqnqn6Rp
+One zip with every file: https://gofile.io/d/Oh13UYna
 
 The zip holds:
 
@@ -18,6 +18,8 @@ The zip holds:
 - Image_Descriptors_Presentation.pptx - 14 slides, English
 - index.html - local download page
 - README_ar.txt - Arabic read me
+- photos/ - 7 photos used in the run
+- results/ - match images, CSVs, charts
 
 ## Run
 
